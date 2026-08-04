@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Layout</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background: #555;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Main Layout */
+        main {
+            display: flex;
+            min-height: 400px;
+        }
+
+        /* Content */
+        .content {
+            width: 70%;
+            padding: 20px;
+            background: #f4f4f4;
+        }
+
+        /* Sidebar */
+        aside {
+            width: 30%;
+            padding: 20px;
+            background: #ddd;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        ul{
+            width: 100%;
+            margin: 20px 0px;
+            list-style-type: none;
+        }
+        li{
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Information Technology</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Service</a>
+        <a href="#">Login</a>
+    </nav>
+
+    <main>
+        <section class="content">
+            <h2>Main Content</h2>
+            <p>
+                This is the main content area. Here you can add articles,
+                information, images, and other website content.
+            </p>
+        </section>
+
+        <aside>
+            <h2>Sidebar</h2>
+            <p>
+                This is the sidebar section.
+            </p>
+            <ul>
+                <li><a href="#">Add student</a></li>
+                <li><a href="#">View student</a></li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Website | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
